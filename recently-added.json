@@ -314,6 +314,18 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "Mihomet",
+      "url": "https://github.com/mihomet/mihomet",
+      "downloadUrl": [],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "VPN"
+      ],
+      "urlFork": null,
+      "description": ""
     }
   ]
 }
