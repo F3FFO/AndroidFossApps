@@ -389,7 +389,7 @@
     "applicationName": "Aniyomi",
     "url": "https://github.com/aniyomiorg/aniyomi",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "Reader & Viewer",
@@ -1219,7 +1219,7 @@
     "applicationName": "BotForge",
     "url": "https://github.com/L4TTiCe/BotForge",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "Artificial Intelligence"
@@ -2843,7 +2843,7 @@
     "applicationName": "exteraGram",
     "url": "https://github.com/exteraSquad/exteraGram",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": true,
     "tags": [
       "Chat & Messaging",
@@ -4983,7 +4983,7 @@
     "applicationName": "Koler",
     "url": "https://github.com/Chooloo/koler",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": false,
     "tags": [
       "Communication",
@@ -5456,7 +5456,7 @@
     "applicationName": "Liftoff!",
     "url": "https://github.com/liftoff-app/liftoff",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "Social Network",
@@ -6377,7 +6377,7 @@
     "applicationName": "mpvKt",
     "url": "https://github.com/abdallahmehiz/mpvKt",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": true,
     "tags": [
       "Media (Audio/Video)",
@@ -6673,7 +6673,7 @@
     "applicationName": "NekoBox for Android",
     "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "VPN"
