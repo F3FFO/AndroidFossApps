@@ -314,6 +314,21 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "MAL+",
+      "url": "https://github.com/idarkalex/MALPlus",
+      "downloadUrl": [
+        "https://github.com/idarkalex/MALPlus/releases/latest"
+      ],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Reader & Viewer",
+        "Manga & Anime"
+      ],
+      "urlFork": null,
+      "description": "Fast, ad-free MyAnimeList client for Android & Windows with AnimeThemes OP/ED streaming, manga tracking, offline cache, and zero telemetry."
     }
   ]
 }
