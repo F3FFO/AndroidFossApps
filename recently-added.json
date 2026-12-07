@@ -314,6 +314,18 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "SonicRoute",
+      "url": "https://github.com/kunkunkunQoQ/SonicRoute",
+      "downloadUrl": [],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Media (Audio/Video)"
+      ],
+      "urlFork": null,
+      "description": "SonicRoute Android app pairs with SonicRoute for Windows over LAN with an 8-digit code for two-way audio sharing and phone screen viewing, and lets you set per-app output on the phone itself."
     }
   ]
 }
