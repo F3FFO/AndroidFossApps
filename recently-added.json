@@ -314,6 +314,21 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "Fern",
+      "url": "https://github.com/wized2/Fern",
+      "downloadUrl": [
+        "https://github.com/wized2/Fern/releases/latest"
+      ],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "System",
+        "Battery"
+      ],
+      "urlFork": null,
+      "description": "Offline Material You system monitor for CPU, RAM, battery, thermals, network and per-app stats; optional Shizuku/root. No ads or tracking."
     }
   ]
 }
