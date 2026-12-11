@@ -314,6 +314,21 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "hachimia",
+      "url": "https://github.com/Buddy-Further/hachimia",
+      "downloadUrl": [
+        "https://github.com/Buddy-Further/hachimia/releases/latest"
+      ],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Artificial Intelligence",
+        "Text Editor & Code Editor/IDE"
+      ],
+      "urlFork": null,
+      "description": "Pure-native zero-Gradle Android AI coding workspace running the official Antigravity CLI, OpenAI-compatible endpoints, and ~250 no-root Termux Linux packages locally."
     }
   ]
 }
