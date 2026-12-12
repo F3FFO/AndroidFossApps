@@ -314,6 +314,21 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "yoio",
+      "url": "https://github.com/bitchballout/yoio-bot",
+      "downloadUrl": [
+        "https://github.com/bitchballout/yoio-bot/releases"
+      ],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Chat & Messaging",
+        "Communication"
+      ],
+      "urlFork": null,
+      "description": "Brazilian open-source (MIT) rule-based chatbot for Android (native Java) with no AI/LLM. It learns from conversation, offers optional username/magic-link login, and searches public online sources to answer. Website: https://yoio.is-a.software"
     }
   ]
 }
