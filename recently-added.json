@@ -314,6 +314,20 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "NoraAI TextCam",
+      "url": "https://github.com/Shroud15/NoraAI-TextCam",
+      "downloadUrl": [],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Artificial Intelligence",
+        "Communication",
+        "Privacy"
+      ],
+      "urlFork": null,
+      "description": "No-root Android client for Nuance Labs (Emma & Nora AI) with a WebRTC Virtual Text & Media Camera, Offline Silent TTS virtual mic (Male/Female), and synced video audio."
     }
   ]
 }
