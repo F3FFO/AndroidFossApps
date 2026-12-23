@@ -314,6 +314,20 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "URnetwork",
+      "url": "https://github.com/urnetwork/android",
+      "downloadUrl": [
+        "https://f-droid.org/packages/com.bringyour.network/"
+      ],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "VPN"
+      ],
+      "urlFork": null,
+      "description": "Decentralized VPN whose traffic exits through members' devices. Free plan of 30 GiB a day; sharing your own connection is optional."
     }
   ]
 }
