@@ -314,6 +314,21 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "Yomu",
+      "url": "https://github.com/adxptived/yomu",
+      "downloadUrl": [],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Reader & Viewer",
+        "Book/Ebook",
+        "Manga & Anime",
+        "Podcast/Audio Player"
+      ],
+      "urlFork": null,
+      "description": "Local-first Android reader for books (EPUB, PDF, FB2, MOBI, DOCX), manga, light novels, and audiobooks with offline dictionaries, Mihon/LNReader plugins, and Audiobookshelf sync."
     }
   ]
 }
