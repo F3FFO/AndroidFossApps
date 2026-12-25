@@ -314,6 +314,19 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "Herald",
+      "url": "https://github.com/iwinties/herald",
+      "downloadUrl": [],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Device automation",
+        "Utilities"
+      ],
+      "urlFork": null,
+      "description": "Local-first TV notification, live camera overlay, floating dashboard, and remote Quick Controls receiver for Android TV, Google TV, and Fire TV (Fire OS 7/8). Works with Home Assistant, MQTT, and ntfy."
     }
   ]
 }
