@@ -314,6 +314,20 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "Off Grid AI Mobile",
+      "url": "https://github.com/off-grid-ai/OGAM",
+      "downloadUrl": [
+        "https://github.com/off-grid-ai/OGAM/releases/latest"
+      ],
+      "isDead": false,
+      "isFork": false,
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "urlFork": null,
+      "description": "Run local LLM chat, vision, Whisper speech-to-text and Stable Diffusion image generation on the phone, offline, with no account."
     }
   ]
 }
