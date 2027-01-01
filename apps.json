@@ -571,18 +571,6 @@
     "description": ""
   },
   {
-    "applicationName": "AppLock",
-    "url": "https://github.com/PranavPurwar/AppLock",
-    "downloadUrl": [],
-    "isDead": false,
-    "isFork": false,
-    "tags": [
-      "Privacy"
-    ],
-    "urlFork": null,
-    "description": ""
-  },
-  {
     "applicationName": "Appteka",
     "url": "https://github.com/solkin/appteka-android",
     "downloadUrl": [],
@@ -1825,18 +1813,6 @@
     "description": ""
   },
   {
-    "applicationName": "Conversations Classic",
-    "url": "https://dev.narayana.im/narayana/conversations-classic",
-    "downloadUrl": [],
-    "isDead": false,
-    "isFork": true,
-    "tags": [
-      "Chat & Messaging"
-    ],
-    "urlFork": "https://github.com/siacs/Conversations",
-    "description": ""
-  },
-  {
     "applicationName": "Copilot OCR",
     "url": "https://github.com/YangDai2003/CopilotOCR-Android",
     "downloadUrl": [],
@@ -2600,19 +2576,6 @@
       "Sport & Health"
     ],
     "urlFork": null,
-    "description": ""
-  },
-  {
-    "applicationName": "Echo",
-    "url": "https://github.com/iad1tya/Echo-Music",
-    "downloadUrl": [],
-    "isDead": false,
-    "isFork": true,
-    "tags": [
-      "Media (Audio/Video)",
-      "YouTube Music"
-    ],
-    "urlFork": "https://github.com/maxrave-dev/SimpMusic",
     "description": ""
   },
   {
@@ -3937,18 +3900,6 @@
     "tags": [
       "File",
       "File Manager"
-    ],
-    "urlFork": null,
-    "description": ""
-  },
-  {
-    "applicationName": "Ghosts IDE",
-    "url": "https://github.com/HanzoDev1375/Ghostide",
-    "downloadUrl": [],
-    "isDead": true,
-    "isFork": false,
-    "tags": [
-      "Text Editor & Code Editor/IDE"
     ],
     "urlFork": null,
     "description": ""
@@ -7612,19 +7563,6 @@
     "tags": [
       "Sport & Health",
       "Tracker"
-    ],
-    "urlFork": null,
-    "description": ""
-  },
-  {
-    "applicationName": "OpenTune",
-    "url": "https://github.com/Arturo254/OpenTune",
-    "downloadUrl": [],
-    "isDead": false,
-    "isFork": false,
-    "tags": [
-      "Media (Audio/Video)",
-      "YouTube Music"
     ],
     "urlFork": null,
     "description": ""
