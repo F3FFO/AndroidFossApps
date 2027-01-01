@@ -935,7 +935,7 @@
     "applicationName": "AyuGram for Android",
     "url": "https://github.com/AyuGram/AyuGram4A",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": true,
     "tags": [
       "Chat & Messaging",
@@ -1789,7 +1789,7 @@
     "applicationName": "Confidant",
     "url": "https://github.com/YangDai-Github/Encryptor-Android",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": false,
     "tags": [
       "Privacy",
@@ -1840,7 +1840,7 @@
     "applicationName": "Copilot OCR",
     "url": "https://github.com/YangDai2003/CopilotOCR-Android",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": false,
     "tags": [
       "Artificial Intelligence"
@@ -2254,7 +2254,7 @@
     "applicationName": "Dimett",
     "url": "https://github.com/MateriiApps/Dimett",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "Social Network",
@@ -4971,7 +4971,7 @@
     "applicationName": "Kolab Notes",
     "url": "https://github.com/konradrenner/kolabnotes-android",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": false,
     "tags": [
       "Note"
@@ -5774,7 +5774,7 @@
     "applicationName": "M3UAndroid",
     "url": "https://github.com/oxyroid/M3UAndroid",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": false,
     "tags": [
       "Media (Audio/Video)",
@@ -6441,7 +6441,7 @@
     "applicationName": "Multi-Calculator",
     "url": "https://github.com/YangDai2003/Multi-Calculator-Android",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "Calculator"
@@ -6478,7 +6478,7 @@
     "applicationName": "Musekit",
     "url": "https://github.com/Kwasow/Musekit",
     "downloadUrl": [],
-    "isDead": false,
+    "isDead": true,
     "isFork": false,
     "tags": [
       "Media (Audio/Video)",
@@ -8483,7 +8483,7 @@
     "applicationName": "RadioDroid",
     "url": "https://github.com/segler-alex/RadioDroid",
     "downloadUrl": [],
-    "isDead": true,
+    "isDead": false,
     "isFork": false,
     "tags": [
       "Media (Audio/Video)",
