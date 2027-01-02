@@ -314,6 +314,19 @@
       ],
       "urlFork": null,
       "description": "Lightweight Android utility that analyzes battery drain, deep sleep duration, and charging information."
+    },
+    {
+      "applicationName": "LilyBloom Music",
+      "url": "https://github.com/21xthSerenade/LilyBloom-Music",
+      "downloadUrl": [],
+      "isDead": false,
+      "isFork": true,
+      "tags": [
+        "Music",
+        "YouTube Music"
+      ],
+      "urlFork": "https://github.com/kushagrasinghx/BitChord",
+      "description": "Free and open-source YouTube Music client with synced and karaoke lyrics, Listen Together rooms, a lyric video studio, and Android TV / Wear OS companions."
     }
   ]
 }
